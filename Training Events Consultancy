@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Medallion Centre PLT - HRDC accredited training provider, expert events management, and customized business consultancy services." />
+  <meta name="keywords" content="Medallion Centre, HRDC training, corporate events, business consultancy, training needs analysis, event management, business improvement" />
+  <meta name="author" content="Medallion Centre PLT" />
+  <title>Medallion Centre PLT</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #004080;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #025aab;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      padding: 15px 20px;
+      text-decoration: none;
+      display: inline-block;
+      transition: background 0.3s;
+      flex: 1 0 auto;
+      text-align: center;
+    }
+    nav a:hover {
+      background: #013f6b;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: 20px auto;
+      background: white;
+      box-shadow: 0 0 10px #ccc;
+      border-radius: 5px;
+    }
+    h2 {
+      color: #004080;
+      border-bottom: 3px solid #025aab;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+    ul.process-steps {
+      list-style: decimal inside;
+      padding-left: 0;
+      margin-top: 15px;
+      margin-bottom: 25px;
+    }
+    ul.process-steps li {
+      margin-bottom: 12px;
+    }
+    ul, ol {
+      margin-left: 20px;
+    }
+    .emphasis {
+      font-weight: bold;
+      color: #c00;
+    }
+    footer {
+      background: #004080;
+      color: white;
+      text-align: center;
+      padding: 15px 10px;
+      font-size: 0.9em;
+      margin-top: 40px;
+    }
+    form {
+      max-width: 600px;
+      margin: auto;
+    }
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+    }
+    input[type="text"], input[type="email"], textarea {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 3px;
+      box-sizing: border-box;
+      font-size: 1em;
+    }
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+    button {
+      background: #004080;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 3px;
+      cursor: pointer;
+      font-size: 1em;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #013f6b;
+    }
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+      }
+      nav a {
+        flex: none;
+        border-top: 1px solid #013f6b;
+      }
+      nav a:first-child {
+        border-top: none;
+      }
+      section {
+        margin: 15px 10px;
+        padding: 20px 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Medallion Centre PLT</h1>
+  <p>Training Provider | Events Management | Business Consultancy</p>
+</header>
+
+<nav>
+  <a href="#training">Training Provider</a>
+  <a href="#events">Events Management</a>
+  <a href="#consultancy">Business Consultancy</a>
+  <a href="#contact">Contact Us</a>
+</nav>
+
+<section id="training">
+  <h2>Training Provider</h2>
+  <p>Medallion Centre PLT is <strong>HRDC accredited</strong>. We conduct both public and in-house exclusive training for corporations.</p>
+  
+  <h3>Our Step-by-Step Training Process</h3>
+  <ol class="process-steps">
+    <li>Conduct a <strong>Training Needs Analysis</strong> in co-operation with the company.</li>
+    <li>Design and plan the training - outline, duration, and activities - and provide it to the company for review and/or amendments.</li>
+    <li>Submit for HRDC approval (if applicable).</li>
+    <li>Prepare and book the venue, food & beverage, transportation, and accommodation (as required).</li>
+    <li>Conduct the training and obtain feedback.</li>
+  </ol>
+  
+  <p class="emphasis">
+    Rather than maximizing fees to the allowable HRDC amount, Medallion Centre PLT charges based on the actual costs incurred. 
+    This approach provides an opportunity for companies to benefit from multiple training sessions.
+  </p>
+  
+  <p>
+    Medallion Centre PLT is committed to building long-term relationships with companies to support their continuous development needs.
+  </p>
+</section>
+
+<section id="events">
+  <h2>Events Management</h2>
+  <p>Medallion Centre PLT will take care of all your corporate events needs including:</p>
+  <ul>
+    <li>Annual Dinners</li>
+    <li>Family Days</li>
+    <li>Shareholder Meetings</li>
+    <li>Corporate General Meetings</li>
+  </ul>
+  <p>We manage events based on the company budget, offering a wide range of venues and activities to suit any budget. So, no matter how large or small your budget is, consider Medallion Centre PLT to create a different and uniquely enjoyable event for all concerned.</p>
+</section>
+
+<section id="consultancy">
+  <h2>Business Consultancy</h2>
+  <p>Medallion Centre PLT offers customised business consultancy based on the company's needs. Whether it is better warehouse management, finance, or cost controls, we have industry experts to assist you in achieving the best outcomes for your business.</p>
+  <p><strong>Call us now</strong> and let us assist you in improving your bottom line and overall company health.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form action="mailto:info@medallioncentreplt.com" method="post" enctype="text/plain">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="Name" required />
+    
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="Email" required />
+    
+    <label for="phone">Phone:</label>
+    <input type="text" id="phone" name="Phone" />
+    
+    <label for="message">Message:</label>
+    <textarea id="message" name="Message" required></textarea>
+    
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  &copy; 2025 Medallion Centre PLT | Contact: info@medallioncentreplt.com | Phone: +60 1234 5678
+</footer>
+
+</body>
+</html>
